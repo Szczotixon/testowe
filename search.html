@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Wyszukiwarka Graczy - Esport News</title>
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body class="search-page">
+
+    <header>
+        <h1>Esport News</h1>
+        <nav>
+            <a href="main.html">Strona główna</a>
+            <a href="mecze.html">Mecze</a>
+            <a href="ranking.html">Rankingi</a>
+            <a href="search.html" class="active">Wyszukiwarka</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        <aside class="left filters">
+            <h2 style="margin-top: 0; color: #38bdf8;">Wyszukaj</h2>
+            <input type="text" id="searchInput" placeholder="Napisz nick gracza..." style="width: 100%; padding: 10px; margin-bottom: 25px; border-radius: 6px; border: none; background: #334155; color: white; outline: none;">
+
+            <h2>Filtry</h2>
+            <h3 style="color: #94a3b8; font-size: 14px;">Drużyna</h3>
+            <div id="filter-teams" style="max-height: 180px; overflow-y: auto; color: #cbd5e1; font-size: 14px; margin-bottom: 25px;">
+                <p style="font-size: 12px; color: #94a3b8;">Ładowanie...</p>
+            </div>
+
+            <h3 style="color: #94a3b8; font-size: 14px;">Narodowość</h3>
+            <div id="filter-countries" style="max-height: 180px; overflow-y: auto; color: #cbd5e1; font-size: 14px;">
+                <p style="font-size: 12px; color: #94a3b8;">Ładowanie...</p>
+            </div>
+        </aside>
+
+        <main class="news-feed" id="players-list">
+            <p style="text-align: center; color: #94a3b8; margin-top: 50px;">Pobieranie bazy zawodników z API...</p>
+        </main>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Esport News - Projekt na zaliczenie - Autorzy : Przemysław Prusik, Dawid Treszczotko i Łukasz Prokopiuk</p>
+        <p>Dane dostarczone przez PandaScore API i HLTV RSS</p>
+    </footer>
+
+    <script src="search.js"></script>
+</body>
+</html>

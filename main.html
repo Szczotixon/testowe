@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Esport News - CS:GO Center</title>
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+    <header>
+        <h1>Esport News</h1>
+        <nav>
+            <a href="main.html" class="active">Strona główna</a>
+            <a href="mecze.html">Mecze</a>
+            <a href="ranking.html">Rankingi</a>
+            <a href="search.html">Wyszukiwarka</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        <aside class="left">
+            <div class="ranking-section">
+                <h2>Top 5 Drużyn</h2>
+                <ol class="ranking-list" id="lista-druzyn">
+                    <li><span class="rank">...</span> Ładowanie danych...</li>
+                </ol>
+            </div>
+            <div class="ranking-section">
+                <h2>Top 5 Zawodników</h2>
+                <ol class="ranking-list" id="lista-zawodnikow">
+                    <li><span class="rank">...</span> Ładowanie danych...</li>
+                </ol>
+            </div>
+        </aside>
+
+        <main class="news-feed">
+            <h2>Ostatnie Newsy</h2>
+            <div id="news-container">
+                </div>
+        </main>
+
+        <aside class="right">
+            <h2>Nadchodzące mecze</h2>
+            <ul id="lista-meczow" class="match-list">
+                <li>Ładowanie meczów z API...</li>
+            </ul>
+        </aside>
+    </div>
+
+    <div id="popup" class="popup">
+        <div class="popup-content">
+            <h2 id="popup-title">Głosuj na zwycięzcę</h2>
+            <button id="voteTeam1" class="btn-vote">Drużyna 1</button>
+            <div class="vs-text">VS</div>
+            <button id="voteTeam2" class="btn-vote">Drużyna 2</button>
+
+            <div class="results-container">
+                <div class="bar-label">Rozkład głosów:</div>
+                <div class="bar-container"><div id="bar1" class="bar">0%</div></div>
+                <div class="bar-container"><div id="bar2" class="bar">0%</div></div>
+            </div>
+            <p id="result"></p>
+            <div class="popup-footer">
+                <button id="resetVotes" class="btn-secondary">Resetuj</button>
+                <button id="closeBtn" class="btn-secondary">Zamknij</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <footer>
+        <p>&copy; 2026 Esport News - Projekt na zaliczenie - Autorzy : Przemysław Prusik, Dawid Treszczotko i Łukasz Prokopiuk</p>
+        <p>Dane dostarczone przez PandaScore API i HLTV RSS</p>
+    </footer>
+</body>
+</html>

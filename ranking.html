@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Rankingi - Esport News</title>
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+
+    <header>
+        <h1>Esport News</h1>
+        <nav>
+            <a href="main.html">Strona główna</a>
+            <a href="mecze.html">Mecze</a>
+            <a href="ranking.html" class="active">Rankingi</a>
+            <a href="search.html">Wyszukiwarka</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        <div class="ranking-wrapper">
+            
+            <section class="ranking-column">
+                <h2>Top 10 Drużyn</h2>
+                <ul class="ranking-list" id="ranking-druzyn-full">
+                    <li><span class="rank">-</span> Ładowanie drużyn...</li>
+                </ul>
+            </section>
+
+            <section class="ranking-column">
+                <h2>Top 10 Zawodników</h2>
+                <ul class="ranking-list" id="ranking-zawodnikow-full">
+                    <li><span class="rank">-</span> Ładowanie zawodników...</li>
+                </ul>
+            </section>
+
+        </div>
+    </div>
+
+    <script src="ranking.js"></script>
+    <footer>
+        <p>&copy; 2026 Esport News - Projekt na zaliczenie - Autorzy : Przemysław Prusik, Dawid Treszczotko i Łukasz Prokopiuk</p>
+        <p>Dane dostarczone przez PandaScore API i HLTV RSS</p>
+    </footer>
+</body>
+</html>
